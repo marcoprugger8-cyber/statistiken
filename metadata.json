@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Copy of red league",
+  "description": "A web app to manage dart league teams, players, and matches. Data is extracted from bulk screenshot uploads using AI, providing detailed statistics and visualizations.",
+  "requestFramePermissions": []
+}
